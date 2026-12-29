@@ -41,3 +41,4 @@ Explain anything they must tap in plain words.
 ## Saves
 Changing the shape of `GameState` means: raise `SAVE_VERSION`, add a migration in `src/state/save.ts`, and add
 a save made by the new version to `tests/fixtures/saves/`. Never change or remove an old fixture.
+Never remove or rename a life event, choice, cause of death, birthplace or era id: saves refer to them.
